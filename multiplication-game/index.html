@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>유치찬란 구구단 대모험!</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jua&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Confetti Library -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+    <div class="game-container">
+        <header>
+            <div class="title-area">
+                <h1>🎉 구구단 대모험! 🎉</h1>
+            </div>
+            <div class="score-board">
+                <span class="score-badge">점수: <span id="score">0</span></span>
+                <span class="combo-badge" id="combo-badge" style="display: none;">🔥 콤보: <span id="combo">0</span></span>
+            </div>
+        </header>
+
+        <main>
+            <div class="character-area">
+                <div id="character" class="character-emoji">🤔</div>
+            </div>
+            
+            <div class="problem-area">
+                <div class="problem-card">
+                    <span id="num1">?</span> 
+                    <span class="operator">×</span> 
+                    <span id="num2">?</span> 
+                    <span class="operator">=</span> 
+                    <span id="question-mark">❓</span>
+                </div>
+            </div>
+
+            <div class="options-area" id="options">
+                <button class="option-btn" onclick="checkAnswer(0)" id="btn0">1</button>
+                <button class="option-btn" onclick="checkAnswer(1)" id="btn1">2</button>
+                <button class="option-btn" onclick="checkAnswer(2)" id="btn2">3</button>
+                <button class="option-btn" onclick="checkAnswer(3)" id="btn3">4</button>
+            </div>
+        </main>
+
+        <div id="feedback-overlay" class="hidden">
+            <h2 id="feedback-message">정답이야! 🌟</h2>
+        </div>
+    </div>
+    
+    <script src="app.js"></script>
+</body>
+</html>
